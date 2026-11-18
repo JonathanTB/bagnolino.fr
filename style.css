@@ -183,6 +183,17 @@ th { color: var(--text-3); font-weight: 600; font-size: 13px; letter-spacing: .0
 .faq details[open] summary::after { rotate: 45deg; }
 .faq details p { margin: 0; padding: 0 24px 22px; color: var(--text-2); }
 
+/* ── Guides ── */
+.liste-guides { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
+.liste-guides a { display: block; padding: 22px 26px; border-radius: 20px; text-decoration: none; color: inherit; }
+.liste-guides strong { display: block; font-size: 19px; color: var(--brand); margin-bottom: 4px; }
+.liste-guides span { color: var(--text-2); font-size: 16px; }
+.feuille h3 { font-size: 19px; margin: 28px 0 10px; letter-spacing: -.01em; }
+.sources { font-size: 15px; color: var(--text-2); }
+.sources li { margin-bottom: 6px; }
+.suite { margin-top: 16px; }
+.page .final { margin-top: 32px; }
+
 /* ── Pied de page ── */
 .pied {
   max-width: 1048px; margin: 0 auto; padding: 32px 0 48px;

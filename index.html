@@ -3,12 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Bagnolino — le carnet d'entretien de votre voiture</title>
+  <title>Bagnolino : le carnet d'entretien de votre voiture</title>
   <meta name="description" content="Bagnolino lit vos factures de garage et tient le carnet d'entretien de votre voiture. Historique prouvé, prochaines échéances, transmission à l'acheteur.">
   <meta name="theme-color" content="#faf9f6">
+  <link rel="canonical" href="https://bagnolino.fr/">
+  <meta name="apple-itunes-app" content="app-id=6799707396">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://bagnolino.fr/">
-  <meta property="og:title" content="Bagnolino — le carnet d'entretien de votre voiture">
+  <meta property="og:title" content="Bagnolino : le carnet d'entretien de votre voiture">
   <meta property="og:description" content="Photographiez une facture de garage : Bagnolino tient le carnet, prévoit la suite et le transmet à l'acheteur le jour où vous vendez.">
   <meta property="og:image" content="https://bagnolino.fr/img/og.jpg">
   <meta name="twitter:card" content="summary_large_image">
@@ -17,12 +19,71 @@
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preload" href="/fonts/instrument-sans-700.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://bagnolino.fr/#editeur",
+      "name": "Bagnolino",
+      "url": "https://bagnolino.fr/",
+      "logo": "https://bagnolino.fr/apple-touch-icon.png",
+      "email": "support@bagnolino.fr"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://bagnolino.fr/#site",
+      "name": "Bagnolino",
+      "url": "https://bagnolino.fr/",
+      "inLanguage": "fr",
+      "publisher": {
+        "@id": "https://bagnolino.fr/#editeur"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "Bagnolino",
+      "operatingSystem": "iOS",
+      "applicationCategory": "UtilitiesApplication",
+      "inLanguage": "fr",
+      "description": "Bagnolino lit vos factures de garage et tient le carnet d'entretien de votre voiture. Historique prouvé, prochaines échéances, transmission à l'acheteur.",
+      "url": "https://bagnolino.fr/",
+      "installUrl": "https://apps.apple.com/fr/app/bagnolino/id6799707396",
+      "publisher": {
+        "@id": "https://bagnolino.fr/#editeur"
+      },
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Gratuit : une voiture et une facture",
+          "price": "0",
+          "priceCurrency": "EUR"
+        },
+        {
+          "@type": "Offer",
+          "name": "Premium mensuel",
+          "price": "2.99",
+          "priceCurrency": "EUR"
+        },
+        {
+          "@type": "Offer",
+          "name": "Premium annuel",
+          "price": "19.99",
+          "priceCurrency": "EUR"
+        }
+      ]
+    }
+  ]
+}
+  </script>
 </head>
 <body>
   <div class="taches" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
   <header class="entete verre">
     <a class="marque" href="/"><i aria-hidden="true"></i>Bagnolino</a>
     <nav aria-label="Principale">
+      <a href="/guides/">Guides</a>
       <a href="/confidentialite/">Confidentialité</a>
       <a href="/support/">Support</a>
     </nav>
@@ -113,6 +174,7 @@
   </main>
 
   <footer class="pied">
+    <a href="/guides/">Guides</a>
     <a href="/confidentialite/">Confidentialité</a>
     <a href="/support/">Support</a>
     <a href="/mentions-legales/">Mentions légales</a>
